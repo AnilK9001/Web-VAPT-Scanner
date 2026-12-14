@@ -1,0 +1,20 @@
+
+
+TIMEOUT = 10
+
+MAX_PAGES = 10
+
+USER_AGENT = "WebVAPTScanner/1.0"
+
+REQUEST_DELAY = 1
+
+REPORT_DIRECTORY = "reports"
+
+DATABASE_NAME = "vapt_scans.db"
+
+LOG_DIRECTORY = "logs"
+
+ENABLE_SQLI_TEST = False
+ENABLE_XSS_TEST = False
+
+AUTHORIZED_TARGET = None
